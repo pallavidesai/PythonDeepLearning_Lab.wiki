@@ -4,8 +4,6 @@
 
 **Submitted by:**
 
-**Name	             Class ID**
-
 **Pallavi Desai	        6**
 
 **Mihir Manoj Pitale	25**
@@ -88,6 +86,51 @@ The task to write a python function to create Hospital admission System.
 * Use at least one private data member in your code
 * Use multiple Inheritance at least once
 * Create instances of all classes and show the relationship between them
+
+### Task 5
+
+* download a webpage contains a table using Request library.
+* parse the page using Beautifusoup library. 
+* save all the information of the table in a file.
+
+## CONFIGURATION
+
+For executing the tasks given in the lab assignment, advanced version of Python 3.6.4 is used and the code is built in PYCHARM Software.
+
+## INPUT/OUTPUT SCREENSHOTS
+
+### Task1
+
+As you can see input is "Deep learning D". Spaces are not taken into account.And hence "p" should be the output.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/NonRepeating_output.PNG)
+
+### Task2
+
+File 1 contents before running program
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/file1_before.PNG)
+
+File1 contents after running program
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/file1_after.PNG)
+
+### Task3
+
+Input is taken by user 2 times. One for Python list and other for web application.
+Output will be the difference of python and web application sets.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/setOperation_Output.PNG)
+
+### Task4
+
+Contents of TableContents.txt file after running program. It has table contents from given website.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/webScrappingFile.PNG)
+
+
+ 
+
 
 
 
