@@ -123,6 +123,10 @@ Output will be the difference of python and web application sets.
 
 ### Task4
 
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/classOut.png)
+
+### Task5
+
 Contents of TableContents.txt file after running program. It has table contents from given website.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/webScrappingFile.PNG)
@@ -169,6 +173,36 @@ Use .difference set operation to find only python students. Operation only retur
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/setOperation_Output1.PNG) 
 
 ### Task 4
+
+Hierarchy- person- employee, doctor, patient, medical intern student, student
+Firstly, we created a class called patient defined by in-it constructors using name, number, age and day.
+Then we called in get function to print name, age, number of the patient.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/class1.png)
+ 
+Now, we have added a private member in class patient whose output is hidden.
+ 
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/class2.png)
+
+Similarly, we create a Doctor class as to know by which doctor name and department the patient is to be treated with.
+We set the get functions to return the value to the class.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/class3.png)
+ 
+Now, a class person is created which has a first name and last name common for all the classes.
+We have also inherited class Employee with class person, so that it contains the properties of class Person. Inheritance of all other classes under class Person can also be done in the similar way as all other classes comes under category of Person, but since the task requires us to show one inheritance at first, we thereby show one inheritance.
+Also, we have used the super call method to call parameters of person class.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/class4.png)
+ 
+Now, we create an additional class student, thereby using multiple inheritance to create new class by merging Student class and Employee class.
+Finally, we create objects to represent the classes and their parameters accordingly.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/class5.png)
+  
+Above, we call in the get functions by using object defined to get the data printed in the output.
+
+https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/class6.png
 
 ### Task 5
 
