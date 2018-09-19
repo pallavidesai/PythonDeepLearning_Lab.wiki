@@ -132,14 +132,14 @@ Contents of TableContents.txt file after running program. It has table contents 
 
 ### Task 1
 
-Take input from user and convert 
+Take input from user and put in a string. And remove all white spaces between them.
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/NonRepeating1.PNG)
 
-Put it in dictionary. Character and its count.
+Create a dictionary put Character and its count into it.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/NonRepeating2.PNG) 
 
-Find key whose value is one in dictionary.
+Find key whose value is one in dictionary. And that is non repeating character. If checker is 0 there is non non repeating character. 
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/NonRepeating3.PNG)
 
