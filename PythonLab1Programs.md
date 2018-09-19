@@ -103,7 +103,7 @@ For executing the tasks given in the lab assignment, advanced version of Python 
 
 As you can see input is "Deep learning D". Spaces are not taken into account.And hence "p" should be the output.
 
-![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/NonRepeating_output.PNG)
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/NonRepeating_output%20-%20Copy.PNG)
 
 ### Task2
 
