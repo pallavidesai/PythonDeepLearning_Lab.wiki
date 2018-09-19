@@ -128,6 +128,64 @@ Contents of TableContents.txt file after running program. It has table contents 
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/webScrappingFile.PNG)
 
+## IMPLEMENTATION & CODE SNIPPET
+
+### Task 1
+
+Take input from user and convert 
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/NonRepeating1.PNG)
+
+Put it in dictionary. Character and its count.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/NonRepeating2.PNG) 
+
+Find key whose value is one in dictionary.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/NonRepeating3.PNG)
+
+### Task 2
+
+Open file ,read its contents and put it in string. Covert charters in string into lower to make it case insensitive.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/file_operation1.PNG)
+
+Find common words between two sets. i.e contents of file 1 and file 2 common words.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/file_operation2.PNG)
+
+Remove all common words from file 1 set and write it back to file.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/file_operation3.PNG)
+
+
+### Task 3
+
+Get list of python students and web application students from  user.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/setOperation_Output1.PNG)
+
+
+Use .difference set operation to find only python students. Operation only returns elements which are in set1 and not in set2.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/setOperation_Output1.PNG) 
+
+### Task 4
+
+### Task 5
+
+Importing Beautifusoup libraries and downloading a webpage with url "https://www.fantasypros.com/nfl/reports/leaders/qb.php?year=2015".
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/webScrapping1.PNG)
+
+Obtaining table contents using Request library then parse the page using Beautifusoup library and put it in file.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/webScrapping2.PNG)
+ 
+
+
+
+
+
 
  
 
