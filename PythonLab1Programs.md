@@ -10,16 +10,16 @@
 
 ## Contents Of this wiki
 
-1.	Author
+1.	Introduction
 2.	Objective
-3.	Features
+3.	Approaches
 4.	Configuration
 5.	Input/Output Screenshots
-6.	Implementation & Code Snippet
-7.	Deployment
+6.	Workflow (Implementation)
+7.      Conclusion
 8.	References
 
-## AUTHOR
+## Introduction
 
 This document is a part of Lab Assignment #1 submitted by Pallavi Desai(Class Id 6),Mihir Manoj Pitale(Class Id 25), graduate students at University of Missouri Kansas City. The lab assignment carried out under Python and Deep Learning course(CS5590) taught by Dr. Yungyug Lee along with Bharghavi, Saira and Shravanthi.
 
@@ -46,7 +46,7 @@ The assignment is divided into five tasks which focuses to make one familiar wit
 
 5. To program a code which download a webpage contains a table using Request library, then parse the page using Beautifusoup library and save all the information of the table in a file.
 
-## FEATURES
+## Approach
 
 The features involved in each task are documented below.
 
@@ -131,7 +131,7 @@ Contents of TableContents.txt file after running program. It has table contents 
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/webScrappingFile.PNG)
 
-## IMPLEMENTATION & CODE SNIPPET
+## Workflow (Implementation)
 
 ### Task 1
 
@@ -213,6 +213,11 @@ Importing Beautifusoup libraries and downloading a webpage with url "https://www
 Obtaining table contents using Request library then parse the page using Beautifusoup library and put it in file.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/webScrapping2.PNG)
+
+
+## Conclusion
+
+We used concepts of python like Lists, Conditional Statements, Loops, File Operations, Sets, Object Oriented Classes ,Web Scrapping and wrote programs using these. Wrote above mentioned programs using these concepts.
 
 ## REFERENCES
 
