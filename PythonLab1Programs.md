@@ -1,0 +1,105 @@
+# PYTHON LAB ASSIGNMENT -1 
+
+**Submitted On 09/19/2018**
+**Submitted by:**
+**Name	             Class ID**
+**Pallavi Desai	        6**
+**Mihir Manoj Pitale	25**
+
+## Contents Of this wiki
+
+1.	Author
+2.	Objective
+3.	Features
+4.	Configuration
+5.	Input/Output Screenshots
+6.	Implementation & Code Snippet
+7.	Deployment
+8.	Limitations
+9.	References
+
+## AUTHOR
+
+This document is a part of Lab Assignment #1 submitted by Pallavi Desai(Class Id 6),Mihir Manoj Pitale(Class Id 25), graduate students at University of Missouri Kansas City. The lab assignment carried out under Python and Deep Learning course(CS5590) taught by Dr. Yungyug Lee along with Bharghavi, Saira and Shravanthi.
+
+## Objective
+
+The main aim of the lab work is to create an exposure to some basic concepts in Python language like:
+* Lists
+* Conditional Statements
+* Loops
+* File Operations
+* Sets
+* Object Oriented Classes
+* Web Scrapping 
+
+The assignment is divided into five tasks which focuses to make one familiar with basic python concepts listed above.
+
+1. To search in a string and find the first non-repeated characters in that string
+
+2. To remove everything in the File1 which is inside File2 suppose we have two files .
+
+3. To find the list of students who are attending “python” classes but not “Web Application” if we are given You have a list of students who are attending class "Python" and another list of students who are attending class "Web Application".
+
+4. To write a python program to create Hospital admission System using object oriented concepts.
+
+5. To program a code which download a webpage contains a table using Request library, then parse the page using Beautifusoup library and save all the information of the table in a file.
+
+## FEATURES
+
+The features involved in each task are documented below.
+
+### Task 1:
+
+The task to write a python function which takes input string from user and prints
+
+* first non-repeated characters in that string. 
+* if there is space in the string we need to consider the whole as one string.
+  So result cannot be white space.
+* If there are no non-repeated characters print the same.
+
+### Task 2:
+
+Suppose you have two files the task is to remove everything in the File1 which is inside File2.
+
+* Removing function should take care of case sensitivity. Removing should be case insensitive.
+
+### Task 3:
+
+The task to write a python function which takes input from user
+
+* List of Python Students
+* List of Web Application Students
+* And prints students who are attending “python” classes but not “Web Application”.
+
+### Task 4
+
+The task to write a python function to create Hospital admission System.
+
+* code should have at least five classes
+* code should have _init_ constructor in all the classes.
+* code should show inheritance at least once.
+* code should have one super call
+* Use of self is required
+* Use at least one private data member in your code
+* Use multiple Inheritance at least once
+* Create instances of all classes and show the relationship between them
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+
+
+
+
+
