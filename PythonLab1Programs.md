@@ -17,8 +17,7 @@
 5.	Input/Output Screenshots
 6.	Implementation & Code Snippet
 7.	Deployment
-8.	Limitations
-9.	References
+8.	References
 
 ## AUTHOR
 
@@ -39,7 +38,7 @@ The assignment is divided into five tasks which focuses to make one familiar wit
 
 1. To search in a string and find the first non-repeated characters in that string
 
-2. To remove everything in the File1 which is inside File2 suppose we have two files .
+2. To remove everything in the File1 which is inside File2 if we have two files .
 
 3. To find the list of students who are attending “python” classes but not “Web Application” if we are given You have a list of students who are attending class "Python" and another list of students who are attending class "Web Application".
 
