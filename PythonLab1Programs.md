@@ -180,6 +180,14 @@ Importing Beautifusoup libraries and downloading a webpage with url "https://www
 Obtaining table contents using Request library then parse the page using Beautifusoup library and put it in file.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab1/documents/webScrapping2.PNG)
+
+## REFERENCES
+
+https://stackoverflow.com/questions/8270092/remove-all-whitespace-in-a-string-in-python
+
+https://stackoverflow.com/questions/6797984/how-to-convert-string-to-lowercase-in-python
+
+https://stackoverflow.com/questions/4071396/split-by-comma-and-strip-whitespace-in-python
  
 
 
