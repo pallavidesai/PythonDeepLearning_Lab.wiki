@@ -16,7 +16,7 @@
 4.	Configuration
 5.	Input/Output Screenshots
 6.	Workflow (Implementation)
-7.      Conclusion
+7.	Conclusion
 8.	References
 
 ## Introduction
