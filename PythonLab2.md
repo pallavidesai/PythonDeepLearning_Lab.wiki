@@ -27,6 +27,34 @@
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/Objective.PNG)
 
+We are given 4 problems to solve:
+Problem 1:
+
+Objective of Problem 1 is to
+
+* Plot how many of each category is available in dataset.
+* create one prediction model based on Naïve Bayes Classification and evaluate the model
+
+Problem 2:
+
+Objective of Problem 2 is to
+
+* Apply SVC with kernel “poly” degree =4
+* Apply SVC with “rbf” kernel
+* Change gamma and C parameters in the model to see how the result may change and find which was accurate
+
+Problem 3:
+
+Problem 4:
+
+Objective of Problem 4 is to figure out
+
+* K nearest neighbour’s algorithm used and explained to find the necessary output when the value of k changes
+* Description of accuracy provided and why the accuracy changes 
+* Necessary to find right number of k value of better optimization
+
+# Approaches
+
 # Problem 1:
 
 ## To Plot how many of each category is available in loaddigits dataset
@@ -55,7 +83,7 @@ We will then use Naive Bayes to create a model and the will will fit the model u
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/1acc.PNG)
 
-### Output
+# Output
 
 This is output of accuracy of model.
 
@@ -77,7 +105,7 @@ Step3:  Fit te model and calculate accuracy.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/accuracyRbf.PNG)
 
-### OutPut
+# OutPut
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/rbfOutput.PNG)
 
@@ -181,7 +209,7 @@ Step4
 Then we fit the data to train via x and y
 Finally, we predict the accuracy based on the metrics of the data.
 
-### Output:
+#  Output:
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/4Out.PNG)
 
@@ -200,6 +228,10 @@ Finally, we predict the accuracy based on the metrics of the data.
 •Now, we see that 'K' which are the (nearest_neighbours) starts to increase, the model will fit better which  will give Low Variance.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/4Out.PNG)
+
+# Conclusion
+
+We implemented all these problems using python and machine learning concepts.We can lear from these problem set that that 0.1 for gamma and 1 for C is best values. We can also see that if 'K' starts to increase, the model will fit better which  will give Low Variance.We can come to conclusion from these problem sets solved.
 
 # References:
 
