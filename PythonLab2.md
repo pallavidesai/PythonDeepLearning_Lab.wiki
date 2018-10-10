@@ -1,22 +1,64 @@
+# PYTHON LAB ASSIGNMENT -1 
+
+**Submitted On 09/19/2018**
+
+**Submitted by:**
+
+**Pallavi Desai	        6**
+
+**Harshini Medikonda    18**
+
+**Mihir Manoj Pitale	25**
+
+## Contents Of this wiki
+
+1.	Introduction
+2.	Objective
+3.	Approaches
+5.	Input/Output Screenshot
+6.	Conclusion
+7.	References
+
+## Introduction
+
+This document is a part of Lab Assignment #2 submitted by Pallavi Desai (Class Id 6) ,Harshini Medikonda (Class ID 18) and Mihir Manoj Pitale(Class Id 25) graduate students at University of Missouri Kansas City. The lab assignment carried out under Python and Deep Learning course(CS5590) taught by Dr. Yungyug Lee along with Bharghavi, Saira and Shravanthi.
+
+## Objective
+
+The main aim of the lab work is to create an exposure to some basic concepts of machine learning.
+The assignment is divided into four tasks which focuses to make one familiar with basic machine learning concepts.
+
 # Problem 1:
 
 ## To Plot how many of each category is available in loaddigits dataset
 
+Step1: We will import libraries necessary like load_digits for dataset and matplotlib.pyplot for plotting
+
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/1lib.PNG)
+
+Step2: Target data which we got from load_digits dataset will be plotted as show below.After that plt.show() function will be called which will display chart.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/1Plot.PNG)
 
 ### Output
 
-https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/1output.PNG
+This chart will show category is available in loaddigits dataset
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/1output.PNG)
 
 ## And then to create one prediction model based on Naïve Bayes Classification and evaluate the model
 
+We will have to divide given data set into test data and train data. Train data will be used to train our model and test data will be used for testing purpose.We will divide it using using train_test_split() function.
+
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/1init.PNG)
+
+We will then use Naive Bayes to create a model and the will will fit the model using train data. The we compare using test data and will provide accuracy of ye model.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/1acc.PNG)
 
 ### Output
+
+This is output of accuracy of model.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/1Out2.PNG)
 
