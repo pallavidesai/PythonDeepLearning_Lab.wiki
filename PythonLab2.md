@@ -26,33 +26,39 @@ Scenario 1:
 
 When Gamma and C factors are high.
 
-Accuracy score came out to be around 0.933333
 Gamma:2
+
 C:3
 
-https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/TooHigh.PNG
+Accuracy score came out to be around 0.933333
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/TooHigh.PNG)
 
 Scenario 2:
 
 When Gamma and C factors were low.
+
 Gamma:0.1
+
 C:0.02
 
-Accuracy score came out to be around 0.933333
+Accuracy score came out to be around 0.8666
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/TooLow.PNG)
 
 Scenario 3:
 
 When appropriate value is given:
+
 Gamma:0.1
+
 C:1
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/Best.PNG)
 
-Final Conclusion :+1: 
+Final Conclusion :
 
-The best parameters are {'C': 1.0, 'gamma': 0.1} with a score of 0.97
+We can conclude that 0.1 for gamma and 1 for C is best values.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/Best.PNG)
 
