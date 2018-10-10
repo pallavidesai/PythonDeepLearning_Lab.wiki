@@ -1,3 +1,24 @@
+## Apply SVC with kernel “poly” degree =4
+
+Step1: We will import libraries and we will divide data into test data and train data which we got from irish dataset.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/rbcinital.PNG)
+
+Step2: Initialize the model degree 4 as show below.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/rbcdegree.PNG)
+
+Step3:  Fit te model and calculate accuracy.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/accuracyRbf.PNG)
+
+### OutPut
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/rbfOutput.PNG)
+
+
+
+
 ## What is C parameter:
 
 C Parameter will give suggestion on how to make selection of data points it means will control the tradeoff of data given to us for training.
