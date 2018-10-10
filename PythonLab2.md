@@ -16,7 +16,23 @@ Step3:  Fit te model and calculate accuracy.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/rbfOutput.PNG)
 
+## Apply SVC with “rbf” kernel
 
+Step1: We will import libraries and we will divide data into test data and train data which we got from irish dataset.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/2inital.PNG)
+
+Step2: Initialize the model degree 4 as show below.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/2model.PNG)
+
+Step3:  Fit te model and calculate accuracy.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/2accu.PNG)
+
+### OutPut
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/2output.PNG)
 
 
 ## What is C parameter:
