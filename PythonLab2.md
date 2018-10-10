@@ -21,12 +21,11 @@
 
 ## Introduction
 
-This document is a part of Lab Assignment #2 submitted by Pallavi Desai (Class Id 6) ,Harshini Medikonda (Class ID 18) and Mihir Manoj Pitale(Class Id 25) graduate students at University of Missouri Kansas City. The lab assignment carried out under Python and Deep Learning course(CS5590) taught by Dr. Yungyug Lee along with Bharghavi, Saira and Shravanthi.
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/Inroduction.PNG)
 
 ## Objective
 
-The main aim of the lab work is to create an exposure to some basic concepts of machine learning.
-The assignment is divided into four tasks which focuses to make one familiar with basic machine learning concepts.
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/Objective.PNG)
 
 # Problem 1:
 
