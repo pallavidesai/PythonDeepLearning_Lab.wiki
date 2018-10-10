@@ -1,3 +1,27 @@
+# Problem 1:
+
+## To Plot how many of each category is available in loaddigits dataset
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/1lib.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/1Plot.PNG)
+
+### Output
+
+https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/1output.PNG
+
+## And then to create one prediction model based on Naïve Bayes Classification and evaluate the model
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/1init.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/1acc.PNG)
+
+### Output
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/1Out2.PNG)
+
+# Problem Number 2:
+
 ## Apply SVC with kernel “poly” degree =4
 
 Step1: We will import libraries and we will divide data into test data and train data which we got from irish dataset.
@@ -99,6 +123,42 @@ We can conclude that 0.1 for gamma and 1 for C is best values.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/Best.PNG)
 
+# Problem 4:
+
+## k nearest neighbor algorithm Implementation 
+
+Step 1:
+Firstly, we import neighbours, datasets and metrics required and finally we import train_test_split to train and split our data
+
+Step 2:
+Secondly, we load the dataset and select the test size to 20%
+
+Step3:
+Thirdly, we use KNeighborsClassifier where we input value of neighbours = 1 and then 50
+
+Step4
+Then we fit the data to train via x and y
+Finally, we predict the accuracy based on the metrics of the data.
+
+### Output:
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/4Out.PNG)
+
+## k nearest neighbor algorithm accuracy when we change the amount of K.
+
+### Situation 1: When K=1
+
+•First situation when is low as k=1, then the model will be overfit which gives us High Variance.
+
+•K-Value will affect test data, variations in the accuracy accurs.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/4Out.PNG)
+
+### Situation 2: When K=50
+
+•Now, we see that 'K' which are the (nearest_neighbours) starts to increase, the model will fit better which  will give Low Variance.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/4Out.PNG)
 
 # References:
 
