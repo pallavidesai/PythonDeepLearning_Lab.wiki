@@ -103,7 +103,7 @@ This is output of accuracy of model.
 
 ## Apply SVC with kernel “poly” degree =4
 
-Step1: We will import libraries and we will divide data into test data and train data which we got from irish dataset.
+Step1: We will import libraries and we will divide data into test data and train data which we got from loaddigit dataset.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/rbcinital.PNG)
 
@@ -121,7 +121,7 @@ Step3:  Fit te model and calculate accuracy.
 
 ## Apply SVC with “rbf” kernel
 
-Step1: We will import libraries and we will divide data into test data and train data which we got from irish dataset.
+Step1: We will import libraries and we will divide data into test data and train data which we got from loaddigit dataset.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/2inital.PNG)
 
