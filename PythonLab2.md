@@ -4,11 +4,11 @@
 
 **Submitted by:**
 
-**Pallavi Desai	        6**
+**Pallavi Desai	      -  6**
 
-**Harshini Medikonda    18**
+**Harshini Medikonda   - 18**
 
-**Mihir Manoj Pitale	25**
+**Mihir Manoj Pitale	- 25**
 
 ## Contents Of this wiki
 
@@ -44,6 +44,16 @@ Objective of Problem 2 is to
 * Change gamma and C parameters in the model to see how the result may change and find which was accurate
 
 Problem 3:
+
+Objective of Problem 3 is to:
+
+* Read a file as an input
+* Apply lemmatization of the words in the text file
+* Find the bigrams in the text
+* calculate the frequeny of the bigrams in the text
+* Choose five of all bigrams that have repeated most
+* Find the lines of text that has the most common bigrams
+* Concatenate and provide the summarization.
 
 Problem 4:
 
@@ -191,6 +201,56 @@ Final Conclusion :
 We can conclude that 0.1 for gamma and 1 for C is best values.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/Best.PNG)
+
+**Problem 3:**
+
+Natural Language Processing
+
+Step 1: Read the file 
+
+Pasted text into the file and read the data 
+
+Step 2: Apply lemmatization of words
+
+Used nltk library to perform lemmatization. 
+
+Tokenised the data using nltk.word_tokenize(raw) and performed lemmatization on each word.
+
+Step 3: Apply bigrams on the text
+
+Bigrams is set of 2 words that appear consequtively in a sentence. It would add more value when it is a bigram.
+Extracted bigrams using nltk.bigrams(text)
+
+Step 4: Calculated the bigram frequency of the words
+
+Calculated the bigram frequency using nltk.FreqDist(bigrams)
+
+Step 5: Plotted the bigrams that appeared most of the times
+
+Printed the top 5 most frequent bigrams using freq_bi.most_common(5)
+and plotted them using freq_bi.plot(5)
+
+![Plotting most frequent bigrams](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/4_output.png)
+
+Step 6: Extract the sentences that has the most common bigrams
+
+For each line in the file, verified if the bigrams are present in the line.
+If yes, printed the line.
+
+This gives the summarization of the text in the input file. The input file name is data.txt
+
+The code snippet is below:
+
+![Code for NLP](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/3_code.png)
+
+The output screenshots are provided below:
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/1_output.png)
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/2_output.png)
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/3_output.png)
+
 
 # Problem 4:
 
