@@ -206,33 +206,33 @@ We can conclude that 0.1 for gamma and 1 for C is best values.
 
 Natural Language Processing
 
-Step 1: Read the file 
+**Step 1:** Read the file 
 
 Pasted text into the file and read the data 
 
-Step 2: Apply lemmatization of words
+**Step 2:** Apply lemmatization of words
 
 Used nltk library to perform lemmatization. 
 
 Tokenised the data using nltk.word_tokenize(raw) and performed lemmatization on each word.
 
-Step 3: Apply bigrams on the text
+**Step 3:** Apply bigrams on the text
 
 Bigrams is set of 2 words that appear consequtively in a sentence. It would add more value when it is a bigram.
 Extracted bigrams using nltk.bigrams(text)
 
-Step 4: Calculated the bigram frequency of the words
+**Step 4:** Calculated the bigram frequency of the words
 
 Calculated the bigram frequency using nltk.FreqDist(bigrams)
 
-Step 5: Plotted the bigrams that appeared most of the times
+**Step 5**: Plotted the bigrams that appeared most of the times
 
 Printed the top 5 most frequent bigrams using freq_bi.most_common(5)
 and plotted them using freq_bi.plot(5)
 
 ![Plotting most frequent bigrams](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/4_output.png)
 
-Step 6: Extract the sentences that has the most common bigrams
+**Step 6:** Extract the sentences that has the most common bigrams
 
 For each line in the file, verified if the bigrams are present in the line.
 If yes, printed the line.
