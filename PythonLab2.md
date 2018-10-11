@@ -99,7 +99,7 @@ This is output of accuracy of model.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/1Out2.PNG)
 
-# Problem Number 2:
+# Problem 2:
 
 ## Apply SVC with kernel “poly” degree =4
 
@@ -202,7 +202,7 @@ We can conclude that 0.1 for gamma and 1 for C is best values.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/Best.PNG)
 
-**Problem 3:**
+# Problem 3:
 
 Natural Language Processing
 
@@ -259,15 +259,23 @@ The output screenshots are provided below:
 Step 1:
 Firstly, we import neighbours, datasets and metrics required and finally we import train_test_split to train and split our data
 
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/step1.PNG)
+
 Step 2:
 Secondly, we load the dataset and select the test size to 20%
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/step2.PNG)
 
 Step3:
 Thirdly, we use KNeighborsClassifier where we input value of neighbours = 1 and then 50
 
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/step3.PNG)
+
 Step4
 Then we fit the data to train via x and y
 Finally, we predict the accuracy based on the metrics of the data.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/step4.PNG)
 
 #  Output:
 
@@ -295,7 +303,9 @@ We implemented all these problems using python and machine learning concepts.We 
 
 # References:
 
-https://www.quora.com/What-is-the-intuition-behind-the-Cost-and-Gamma-parameters-in-SVM/answer/Vibhu-Singh-20
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/references.PNG)
+
+
 
  
 
