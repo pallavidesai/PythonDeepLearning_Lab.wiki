@@ -25,44 +25,7 @@
 
 ## Objective
 
-![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab2/documnets/Objective.PNG)
-
-We are given 4 problems to solve:
-Problem 1:
-
-Objective of Problem 1 is to
-
-* Plot how many of each category is available in dataset.
-* create one prediction model based on Naïve Bayes Classification and evaluate the model
-
-Problem 2:
-
-Objective of Problem 2 is to
-
-* Apply SVC with kernel “poly” degree =4
-* Apply SVC with “rbf” kernel
-* Change gamma and C parameters in the model to see how the result may change and find which was accurate
-
-Problem 3:
-
-Objective of Problem 3 is to:
-
-* Read a file as an input
-* Apply lemmatization of the words in the text file
-* Find the bigrams in the text
-* calculate the frequeny of the bigrams in the text
-* Choose five of all bigrams that have repeated most
-* Find the lines of text that has the most common bigrams
-* Concatenate and provide the summarization.
-
-Problem 4:
-
-Objective of Problem 4 is to figure out
-
-* K nearest neighbour’s algorithm used and explained to find the necessary output when the value of k changes
-* Description of accuracy provided and why the accuracy changes 
-* Necessary to find right number of k value of better optimization
-
+* To learn what 
 # Approaches
 
 # Problem 1:
