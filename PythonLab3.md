@@ -263,11 +263,7 @@ Val Loss:  720139.375
 
 # References:
 
-https://towardsdatascience.com/understanding-learning-rates-and-how-it-improves-performance-in-deep-learning-d0d4059c1c10
-
-https://developers.google.com/machine-learning/crash-course/reducing-loss/learning-rate
-
-https://stats.stackexchange.com/questions/153531/what-is-batch-size-in-neural-network
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/refer.PNG)
 
 
  
