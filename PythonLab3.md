@@ -160,6 +160,15 @@ Val Loss:  720139.375
 
 ## What is activation function
 
+* Activation function defines whether the neuron must be active or not
+* There are 2 types of activation function
+– Linear activation function : Exists between -1 to 1
+– Non-Linear Activation Function: Exists between 0 to 1
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/acti.PNG)
+
+
+
 ## Output
 
 * Activation Function = Sigmoid 
