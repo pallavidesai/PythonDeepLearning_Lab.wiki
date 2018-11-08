@@ -61,6 +61,14 @@
 
 ## Implementing Linear Regression
 
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/import.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/splitData.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/fit.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/last.PNG)
+
 ## What is learning rate
 
 * Learning rate is parameter which decides how much should be weight of our network  
@@ -76,6 +84,20 @@
 
 ## Output
 
+* Learning rate is low 
+* Learning rate is 0.1
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/learning%20low.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/learning%20low%20graph.PNG)
+
+* Learning rate is high
+* Learning rate is 10
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/learning%20high.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/learning%20high%20graph.PNG)
+
 
 ## What batch size
 
@@ -88,7 +110,7 @@
 
 ## Output 
 
-### When BAtch size is high 
+### When Batch size is high 
 
 * Batch Size = 1024
 * Loss is less compared to previous value 
@@ -106,7 +128,45 @@
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/Batch_Sizelow.PNG)
 
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/batchgraph.PNG)
+
 ## What is optimizer
+
+## Output
+
+For Adam Optimizer 
+
+Val Loss:  406028.0625
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/Batch_Sizelow.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/batchgraph.PNG)
+
+For RMSprop() Optimizer
+
+Val Loss:  720139.375
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/sgd.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/batchgraph.PNG)
+
+## What is activation function
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
 
 
 
