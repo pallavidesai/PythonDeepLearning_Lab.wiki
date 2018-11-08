@@ -185,6 +185,16 @@ Val Loss:  720139.375
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/batchgraph.PNG)
 
+2. Logistic Regression:
+
+The below are the loss graphs and loss values
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/Logistic_loss_graph.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/Logistic_loss_values.PNG)
+
+
+
 
 
 
