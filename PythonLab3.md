@@ -204,58 +204,62 @@ Val Loss:  720139.375
 
 ## Implementing Logistic Regression:
 
+* We implemented the Logistic regression same as linear regression 
+* Here the outcome is whether is person is immigrant or not
+* It is not a continuous variable and has limited outcomes
+* Hence we can say its Logistic Regression
+
 ## Tensor Flow Loss Graph for Logistic Regression
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/tensor2.PNG)
 
-## The below are the loss graphs and loss values
+## Printing the accuracy
 
-![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/Logistic_loss_graph.PNG)
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/TestAccuracy.PNG)
 
-![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/Logistic_loss_values.PNG)
+## Changing hyperparameter
 
+## Batch Size
 
+### Case 1: When Batch Size is high : 1024
+### test accuracy is  0.32491129636764526
 
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/ba.PNG)
 
+### Case 2: When Batch Size is low: 128
+### test accuracy is 0.3124
 
+![](![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/tensor2.PNG))
 
+## optimizer
 
+### Case 1: When optimizer is Adam()
+### test accuracy is  0.32491129636764526
 
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/ba.PNG)
 
+### Case 2: When optimizer is RMSprop()
+### test accuracy is  0.34139484167099
 
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/rm.PNG)
 
+## Activation
 
+### Case 1: When Activation is sigmoid
+### test accuracy is  0.32491129636764526
 
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/ba.PNG)
 
- 
+### Case 2: When optimizer Tanh
+### test accuracy is  0.4475085437297821
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
-
-
-
-
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/ta.PNG)
 
 # Conclusion
 
-We got to know the difference between between linear and logistic regression.
-and how the hyper parameters affect the model .
+* To our model higher the batch size better was the performance
+* For Activation function "Tanh" is more efficient 
+* And for Optimizer "RMSProp" proved to be more efficient for our model 
 
 # References:
 
