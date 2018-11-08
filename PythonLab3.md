@@ -61,11 +61,19 @@
 
 ## Implementing Linear Regression
 
+* We import all libraries we that are necessary
+
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/import.PNG)
+
+* We import data from CSV file and then split it into train data and test data accordingly.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/splitData.PNG)
 
+* We the do model.fit function. Before that we create neural network with specified number of dense layers as shown in below code snippet.
+
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/fit.PNG)
+
+We then plot graph using history object as shown below in the code snippet 
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/last.PNG)
 
@@ -151,6 +159,24 @@ Val Loss:  720139.375
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/batchgraph.PNG)
 
 ## What is activation function
+
+## Output
+
+* Activation Function = Sigmoid 
+* Val Loss:  406028.0625
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/Batch_Sizelow.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/batchgraph.PNG)
+
+* Activation Function = Tanh
+* Val Loss:  686793.625
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/tanh.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/batchgraph.PNG)
+
+
 
 
 
