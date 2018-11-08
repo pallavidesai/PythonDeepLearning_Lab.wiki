@@ -223,7 +223,8 @@ Val Loss:  720139.375
 
 # Conclusion
 
-We implemented all these problems using python and machine learning concepts.We can lear from these problem set that that 0.1 for gamma and 1 for C is best values. We can also see that if 'K' starts to increase, the model will fit better which  will give Low Variance.We can come to conclusion from these problem sets solved.
+We got to know the difference between between linear and logistic regression.
+and how the hyper parameters affect the model .
 
 # References:
 
