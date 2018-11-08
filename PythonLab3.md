@@ -77,6 +77,10 @@ We then plot graph using history object as shown below in the code snippet
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/last.PNG)
 
+## Tensor Flow Graph 
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/tensorFlowGraph.PNG)
+
 ## What is learning rate
 
 * Learning rate is parameter which decides how much should be weight of our network  
@@ -185,9 +189,26 @@ Val Loss:  720139.375
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/batchgraph.PNG)
 
-2. Logistic Regression:
+## Problem 2:
 
-The below are the loss graphs and loss values
+## Logistic Regression:
+
+### What is Logistic Regression:
+
+* As in linear regression,there is a linear relationship between X and Y here.
+* Here X is the input variable and Y is output variable as in the linear regression.
+* Dependent variable (Y) here in logistic regression is not continuous value.
+* As shown in below picture , we can have outcome will have definite set as outcome.
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/logistic.PNG)
+
+## Implementing Logistic Regression:
+
+## Tensor Flow Loss Graph for Logistic Regression
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/tensor2.PNG)
+
+## The below are the loss graphs and loss values
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab3/docs/Logistic_loss_graph.PNG)
 
