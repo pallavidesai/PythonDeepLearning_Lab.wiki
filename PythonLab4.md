@@ -81,8 +81,8 @@ Model fit: After adding CNN layer we will fit the model using model.fit
 
 ## Result
 
-Accuracy : 0.9987
-Loss : 0.0037
+* Accuracy : 0.9987
+* Loss : 0.0037
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/CNN_Result.PNG)
 
@@ -111,11 +111,12 @@ Sentences which are taken from Spam.csv files are sent to the Tokenizer function
 
 Adding RNN Layers:
 
-Model used : SimpleRNN
-Activation function : sigmoid
-Number of epochs : 10
-Number of neurons : 32
-optimizer : adam
+* Model used : SimpleRNN
+* Activation function : sigmoid
+* Number of epochs : 10
+* Number of neurons : 32
+* optimizer : adam
+
 Output dense layer has 1 neuron since we are predicting whether the message is is spam or not.
 Hence only 1 class.
 
@@ -127,8 +128,8 @@ Model fit: After adding CNN layer we will fit the model using model.fit
 
 ## Result
 
-Accuracy : 0.9675
-Loss : 0.1151
+* Accuracy : 0.9675
+* Loss : 0.1151
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/RNN_Result.PNG)
 
@@ -136,19 +137,19 @@ Loss : 0.1151
 
 ## CNN
 
-Dataset : Spam.csv
-Epoch : 10
-Accuracy : 0.9987
-Loss : 0.0037
+* Dataset : Spam.csv
+* Epoch : 10
+* Accuracy : 0.9987
+* Loss : 0.0037
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/CNN_Result.PNG)
 
 ## RNN
 
-Dataset : Spam.csv
-Epoch : 10
-Accuracy : 0.9675
-Loss : 0.1151
+* Dataset : Spam.csv
+* Epoch : 10
+* Accuracy : 0.9675
+* Loss : 0.1151
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/RNN_Result.PNG)
 
