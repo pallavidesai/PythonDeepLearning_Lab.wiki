@@ -64,6 +64,15 @@ Adding CNN Layers:
 
 We will add Convolution layers as shown in the below code snippet 
 
+1. Convolutional input layer
+2. Dropout layer at 20%
+3. Max Pool layer
+4. Convolutional input layer, 256 feature maps
+5. Max Pool layer
+6. Dense layer with 256 feature maps
+7. Dropout layer at 20%
+8. Dense layer with 1 feature maps
+
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/Cnnlayer.PNG)
 
 Model fit: After adding CNN layer we will fit the model using model.fit
