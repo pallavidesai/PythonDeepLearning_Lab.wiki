@@ -32,6 +32,8 @@
 * To Implement the text classification with RNN model
 * To Compare the results of CNN and RNN models for the text classification
 * To Implement the image classification with CNN model
+* Making use of Spam dataset 
+* Each model has epoch 10 
 
 ## Approches
 
@@ -46,6 +48,8 @@ Import libraries
 Dataset 
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/dataset.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/dataset_csv.PNG)
 
 Tokenising Data 
 
@@ -72,6 +76,8 @@ Import libraries
 Dataset 
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/dataset.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/dataset_csv.PNG)
 
 Tokenising Data 
 
@@ -114,16 +120,12 @@ Loss : 0.1151
 ## Conclusion
 
 * Our our model CNN Model proved to be more efficient 
-* CNN model gave accuracy 
-* RNN model gave accuracy
+* CNN model gave 0.9675 accuracy 
+* RNN model gave 0.9987 accuracy
 
 ## References 
 
-https://www.kaggle.com/jacklinggu/keras-mlp-cnn-test-for-text-classification/data
-
-https://en.wikipedia.org/wiki/Convolutional_neural_network
-
-https://en.wikipedia.org/wiki/Recurrent_neural_network
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/references.PNG)
 
 
 
