@@ -89,6 +89,48 @@ Model fit
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/RNN_Result.PNG)
 
+# Comparison
+
+## CNN
+
+Dataset : Spam.csv
+Epoch : 10
+Accuracy : 0.9987
+Loss : 0.0037
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/CNN_Result.PNG)
+
+## RNN
+
+Dataset : Spam.csv
+Epoch : 10
+Accuracy : 0.9675
+Loss : 0.1151
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/RNN_Result.PNG)
+
+## Implement the image classification with CNN model
+
+## Conclusion
+
+* Our our model CNN Model proved to be more efficient 
+* CNN model gave accuracy 
+* RNN model gave accuracy
+
+## References 
+
+https://www.kaggle.com/jacklinggu/keras-mlp-cnn-test-for-text-classification/data
+
+https://en.wikipedia.org/wiki/Convolutional_neural_network
+
+https://en.wikipedia.org/wiki/Recurrent_neural_network
+
+
+
+
+
+
+
 
 
 
