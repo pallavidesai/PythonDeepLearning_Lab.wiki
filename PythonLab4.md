@@ -41,57 +41,85 @@
 
 ## Implementation
 
-Import libraries
+Import libraries:
+Here in this code snippets i have imported all the libraries necessary for our model
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/Import.PNG) 
 
-Dataset 
+Dataset: We are making use of Spam.csv Dataset 
+We are importing into our code as shown below
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/dataset.PNG)
 
+Spam.csv contains spam or not class along with sample messages.
+
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/dataset_csv.PNG)
 
-Tokenising Data 
+Tokenizing Data:
+Sentences which are taken from Spam.csv files are sent to the Tokenizer function as shown below   
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/dataset_token.PNG)
 
-Adding CNN Layers
+Adding CNN Layers:
+
+We will add Convolution layers as shown in the below code snippet 
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/Cnnlayer.PNG)
 
-Model fit
+Model fit: After adding CNN layer we will fit the model using model.fit
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/model.fit.PNG)
 
 ## Result
+
+Accuracy : 0.9987
+Loss : 0.0037
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/CNN_Result.PNG)
 
 ## Implement the text classification with RNN model
 
-Import libraries
+Import libraries:
+Here in this code snippets i have imported all the libraries necessary for our model
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/RNNImport.PNG)
 
 Dataset 
 
+Dataset: We are making use of Spam.csv Dataset 
+We are importing into our code as shown below
+
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/dataset.PNG)
+
+Spam.csv contains spam or not class along with sample messages.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/dataset_csv.PNG)
 
-Tokenising Data 
+Tokenizing Data:
+Sentences which are taken from Spam.csv files are sent to the Tokenizer function as shown below  
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/dataset_token.PNG)
 
-Adding RNN Layers
+Adding RNN Layers:
+
+Model used : SimpleRNN
+Activation function : sigmoid
+Number of epochs : 10
+Number of neurons : 32
+optimizer : adam
+Output dense layer has 1 neuron since we are predicting whether the message is is spam or not.
+Hence only 1 class.
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/rnn_nodel.PNG)
 
-Model fit
+Model fit: After adding CNN layer we will fit the model using model.fit
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/model.fit.PNG)
 
 ## Result
+
+Accuracy : 0.9675
+Loss : 0.1151
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/RNN_Result.PNG)
 
@@ -114,6 +142,10 @@ Accuracy : 0.9675
 Loss : 0.1151
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/RNN_Result.PNG)
+
+### Our our model CNN Model proved to be more efficient 
+### CNN model gave 0.9675 accuracy 
+### RNN model gave 0.9987 accuracy
 
 ## Implement the image classification with CNN model
 
