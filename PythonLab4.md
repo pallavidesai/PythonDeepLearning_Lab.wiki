@@ -176,6 +176,7 @@ The accuracy and loss in tensor board for the new dataset are as shown:
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/4_tensorboard.PNG)
 
 
+Added a dense layer with 100 nuerons for the new dataset as there are 100 classes
 
 ## Conclusion
 
