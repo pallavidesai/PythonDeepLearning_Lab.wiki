@@ -159,6 +159,24 @@ Model fit: After adding CNN layer we will fit the model using model.fit
 
 ## Implement the image classification with CNN model
 
+Dataset: cifar100 
+
+The cifar100 dataset contains 100 classes each containing several images. Applied the CNN model on the cifar-100 dataset to predict the test data. The images in test data belong to one of the classes in the cifar100 dataset
+
+The output is as shown below:
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/4_output.PNG)
+
+The code is as shown below in the screenshot:
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/4_code.PNG)
+
+The accuracy and loss in tensor board for the new dataset are as shown:
+
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/4_tensorboard.PNG)
+
+
+
 ## Conclusion
 
 * Our our model CNN Model proved to be more efficient 
