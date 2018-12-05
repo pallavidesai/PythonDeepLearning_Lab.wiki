@@ -193,6 +193,8 @@ Added a dense layer with 100 nuerons for the new dataset as there are 100 classe
 
 ![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/references.PNG)
 
+https://www.quora.com/Which-is-better-for-text-classification-CNN-or-RNN-Which-areas-of-NLP-do-they-better-suit-to
+
 
 
 
