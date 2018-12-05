@@ -160,11 +160,7 @@ Model fit: After adding CNN layer we will fit the model using model.fit
 
 ## Reason
 
-* RNN is a more 'natural' approach, given that text is naturally sequential.
-* For tasks where length of text is important, it makes sense to go with RNN variants. These types of tasks include question-answering, translation etc
-* For tasks where feature detection in text is more important, for example, searching for angry terms, sadness, abuses, named entities etc Convnets work well
-* Observing this hence for our model CNN worked the best
-* Since we were using long sentences CNN worked best for us
+![](https://github.com/pallavidesai/PythonDeepLearning_Lab/blob/master/Lab4/Documnet/1.PNG)
 
 ## Implement the image classification with CNN model
 
